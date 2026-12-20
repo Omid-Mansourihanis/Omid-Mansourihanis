@@ -24,6 +24,12 @@ I am a PhD candidate in Geosciences at the **Center for Geospatial Technology, T
 
 ## Selected Visualizations and Projects
 
+**What predicts urban traffic congestion?** (animated explainer, 2 min 47 s) — a study of 131,507 census blocks in Chicago, New York, Houston and Los Angeles. Congestion is graded A to F as Level of Service from TomTom GPS probe speeds (2024, Monday morning peak), each block is described by 46 characteristics, and interpretable tree-ensemble models show that a city's physical form (building height, block shape and street layout) predicts where congestion concentrates better than its land use mix or commute choices.
+
+[![What predicts urban traffic congestion? — watch the explainer](https://omid-mansourihanis.github.io/assets/images/los-congestion-explainer-poster.jpg)](https://omid-mansourihanis.github.io/#los-congestion-video)
+
+▶️ [Watch on my website](https://omid-mansourihanis.github.io/#los-congestion-video) · Data & code: [Mendeley Data](https://doi.org/10.17632/4ghf42bs96)
+
 **Land-use compatibility assessment in 3D** (2021, 4 min) — a step-by-step walkthrough of a cell-based model that scores the compatibility of every pair of land uses using neighborhood focal analysis in GIS.
 **Made without AI:** every scene was modeled, analyzed, and animated by hand in ArcGIS ArcScene.
 
